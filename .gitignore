@@ -8,3 +8,11 @@ node_modules
 !.env.example
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+/.cache/
+/.wrangler/
+.dev.vars*
+/test-results/
+/playwright-report/
+/src/lib/generated/
+data/forecasts.json.tmp

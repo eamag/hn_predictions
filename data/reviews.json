@@ -1,0 +1,362 @@
+{
+  "model": "mistral-5-0-nano",
+  "asOf": "2026-12-21",
+  "prompt": "68198d40178de4f5",
+  "reviews": {
+    "38778340-1": {
+      "verdict": "wrong",
+      "explanation": "Trump won the 2024 presidential election 312–226, so Biden did not win reelection.",
+      "sources": [
+        "https://www.archives.gov/electoral-college/2024"
+      ],
+      "digest": "6c53f0cbf95a4957",
+      "claim": "Biden wins reelection comfortably."
+    },
+    "38778340-2": {
+      "verdict": "wrong",
+      "explanation": "The National Archives records all 16 North Carolina electoral votes for Trump.",
+      "sources": [
+        "https://www.archives.gov/electoral-college/2024"
+      ],
+      "digest": "6c53f0cbf95a4957",
+      "claim": "Biden picks up North Carolina."
+    },
+    "38778340-4": {
+      "verdict": "correct",
+      "explanation": "Republicans won a 53–47 majority in the Senate in the November 2024 elections.",
+      "sources": [
+        "https://www.senate.gov/about/parties-leadership/party-division.shtml"
+      ],
+      "digest": "6c53f0cbf95a4957",
+      "claim": "Republicans win the Senate."
+    },
+    "38778340-5": {
+      "verdict": "wrong",
+      "explanation": "Republicans retained the House with a 220–215 majority.",
+      "sources": [
+        "https://history.house.gov/Institution/Party-Divisions/Party-Divisions/"
+      ],
+      "digest": "6c53f0cbf95a4957",
+      "claim": "Democrats retake the House."
+    },
+    "38778340-6": {
+      "verdict": "correct",
+      "explanation": "A New York State Supreme Court jury convicted Trump on all 34 felony counts on May 30, 2024.",
+      "sources": [
+        "https://manhattanda.org/d-a-bragg-announces-34-count-felony-trial-conviction-of-donald-j-trump/"
+      ],
+      "digest": "6c53f0cbf95a4957",
+      "claim": "Trump is convicted in at least one jurisdiction."
+    },
+    "38778340-7": {
+      "verdict": "correct",
+      "explanation": "Trump was sentenced on January 10, 2025, after sentencing was postponed past the November 2024 election.",
+      "sources": [
+        "https://www.reuters.com/legal/trumps-sentencing-measured-judge-confronts-president-elect-2025-01-10/"
+      ],
+      "digest": "6c53f0cbf95a4957",
+      "claim": "Trump's sentencing happens after the election."
+    },
+    "38778340-8": {
+      "verdict": "correct",
+      "explanation": "Trump remained the Republican nominee and won the November 2024 presidential election.",
+      "sources": [
+        "https://www.archives.gov/electoral-college/2024"
+      ],
+      "digest": "6c53f0cbf95a4957",
+      "claim": "Trump refuses to drop out of the race."
+    },
+    "38779432-29": {
+      "verdict": "correct",
+      "explanation": "Bitcoin exceeded its previous record in 2024 and reached $108,268 in December.",
+      "sources": [
+        "https://www.coinglass.com/currencies/BTC/historical-data/2024"
+      ],
+      "digest": "112cc666ff232600",
+      "claim": "Bitcoin will hit an all-time high."
+    },
+    "38781139-1": {
+      "verdict": "wrong",
+      "explanation": "U.S. PCE prices rose 2.5% and core PCE prices rose 2.8% in 2024 while real GDP grew 2.8%, contradicting the predicted deflationary problem.",
+      "sources": [
+        "https://www.bea.gov/news/2025/gross-domestic-product-4th-quarter-and-year-2024-advance-estimate"
+      ],
+      "digest": "d588287f59dc2393",
+      "claim": "Deflation will be stronger than expected and will actually be a problem."
+    },
+    "38784049-2": {
+      "verdict": "wrong",
+      "explanation": "Trump won 312 electoral votes against Harris’s 226. Biden was no longer the nominee.",
+      "sources": [
+        "https://www.archives.gov/electoral-college/2024"
+      ],
+      "digest": "466094182bf17059",
+      "claim": "The Biden/Trump election will be about as close as 2020, with a narrow Biden victory."
+    },
+    "38784049-24": {
+      "verdict": "correct",
+      "explanation": "Bitcoin reached $108,268 on December 17, 2024, clearing the $70,000 target.",
+      "sources": [
+        "https://www.coinglass.com/currencies/BTC/historical-data/2024"
+      ],
+      "digest": "466094182bf17059",
+      "claim": "Bitcoin hits $70,000."
+    },
+    "38788641-1": {
+      "verdict": "correct",
+      "explanation": "Vladimir Putin won Russia’s March 2024 presidential election, securing roughly 87–88% of the vote for another six-year term.",
+      "sources": [
+        "https://www.reuters.com/world/europe/takeaways-what-putins-election-win-tells-us-about-russia-today-2024-03-18/"
+      ],
+      "digest": "cb1eff3b7d4a54dc",
+      "claim": "Putin wins."
+    },
+    "38797936-16": {
+      "verdict": "correct",
+      "explanation": "Labour won the July 4, 2024 UK general election with a parliamentary majority of 411 seats.",
+      "sources": [
+        "https://commonslibrary.parliament.uk/research-briefings/cbp-10009/"
+      ],
+      "digest": "0bab3f28030b93de",
+      "claim": "Labour will win the UK general election."
+    },
+    "38797936-18": {
+      "verdict": "wrong",
+      "explanation": "The Switch 2 was first shown on January 16, 2025, not during the 2024 forecast year.",
+      "sources": [
+        "https://www.nintendo.co.jp/corporate/release/en/2025/250116.html"
+      ],
+      "digest": "0bab3f28030b93de",
+      "claim": "The Nintendo Switch's successor will be unveiled."
+    },
+    "38801148-5": {
+      "verdict": "correct",
+      "explanation": "Solana reached a new all-time high price of $263 in November 2024.",
+      "sources": [
+        "https://coinmarketcap.com/academy/article/bitcoin-dogecoin-xrp-and-solana-see-major-gains-after-bitcoin-hits-monthly-low-ai16z-soars-38percent"
+      ],
+      "digest": "deea7558352e1668",
+      "claim": "SOL will reach an all-time high."
+    },
+    "38801615-11": {
+      "verdict": "correct",
+      "explanation": "The Justice Department sued Apple in March 2024 over alleged smartphone monopolization, and a federal court subsequently found that Google monopolized search markets.",
+      "sources": [
+        "https://www.justice.gov/archives/opa/pr/justice-department-sues-apple-monopolizing-smartphone-markets",
+        "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+      ],
+      "digest": "298684f64da0835a",
+      "claim": "At least one major tech company has to face antitrust action."
+    },
+    "42491707-14": {
+      "verdict": "wrong",
+      "explanation": "Bluesky's user base grew from 25.94 million to 41.41 million accounts during 2025, contradicting the forecast that it would be no more.",
+      "sources": [
+        "https://bsky.social/about/blog/01-29-2026-transparency-report-2025"
+      ],
+      "digest": "12adc2430a7443fa",
+      "claim": "Bluesky will be no more."
+    },
+    "42491707-3": {
+      "verdict": "wrong",
+      "explanation": "Bitcoin peaked near $126,198 in October and ended the year near $87,509.",
+      "sources": [
+        "https://www.coinglass.com/currencies/BTC/historical-data/2025"
+      ],
+      "digest": "12adc2430a7443fa",
+      "claim": "Bitcoin will reach $200k or more and remain largely stable around that price at the end of 2025."
+    },
+    "42492049-6": {
+      "verdict": "wrong",
+      "explanation": "Mark Carney’s Liberal Party formed a minority government, while Pierre Poilievre lost his own riding.",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/cn4jd39g8y1o"
+      ],
+      "digest": "d16b24af0b0db1e0",
+      "claim": "Pierre Poilievre is the new Prime Minister of Canada and holds a majority."
+    },
+    "42492090-1": {
+      "verdict": "correct",
+      "explanation": "On November 13, 2025, Blue Origin delivered the ESCAPADE spacecraft toward Mars and successfully landed the New Glenn first-stage booster on the recovery ship Jacklyn.",
+      "sources": [
+        "https://www.blueorigin.com/news/new-glenn-launches-nasa-escapade-lands-fully-reusable-booster"
+      ],
+      "digest": "55524f9d4c88d096",
+      "claim": "Blue Origin's New Glenn will achieve successful booster recovery and payload delivery to orbit."
+    },
+    "42492644-5": {
+      "verdict": "wrong",
+      "explanation": "Bitcoin's 2025 intraday range stayed below $150,000 throughout the year, so it never reached the forecast target.",
+      "sources": [
+        "https://www.coinglass.com/currencies/BTC/historical-data/2025"
+      ],
+      "digest": "23d4bea0fc45fd6b",
+      "claim": "Bitcoin hits $150k at some point next year and then starts lagging with the general market."
+    },
+    "42493330-5": {
+      "verdict": "wrong",
+      "explanation": "Bitcoin’s lowest price in 2025 was $74,437 on April 7.",
+      "sources": [
+        "https://www.coinglass.com/currencies/BTC/historical-data/2025"
+      ],
+      "digest": "aeffc98a136eba37",
+      "claim": "Bitcoin reaches $50k."
+    },
+    "42494027-2": {
+      "verdict": "wrong",
+      "explanation": "Both NOAA and Copernicus ranked 2025 third, behind 2024 and 2023.",
+      "sources": [
+        "https://climate.copernicus.eu/copernicus-2025-was-third-hottest-year-record",
+        "https://www.ncei.noaa.gov/news/global-climate-202513"
+      ],
+      "digest": "30d07d5b4e0e5467",
+      "claim": "2025 will be the hottest year on record."
+    },
+    "42494027-3": {
+      "verdict": "wrong",
+      "explanation": "Bluesky's 2025 Transparency Report put its user base at 41.41 million accounts, well below 100 million.",
+      "sources": [
+        "https://bsky.social/about/blog/01-29-2026-transparency-report-2025"
+      ],
+      "digest": "30d07d5b4e0e5467",
+      "claim": "Bluesky will reach 100 million users."
+    },
+    "42494053-3": {
+      "verdict": "correct",
+      "explanation": "Baltimore did not play in the February 2025 Super Bowl, which Philadelphia won over Kansas City.",
+      "sources": [
+        "https://www.nfl.com/news/chiefs-eagles-in-super-bowl-lix-what-we-learned-from-philadelphia-s-40-22-win"
+      ],
+      "digest": "5675d1b44415d6a4",
+      "claim": "The Ravens still do not appear in the Super Bowl."
+    },
+    "42494581-1": {
+      "verdict": "correct",
+      "explanation": "TSMC confirmed that its 2nm technology began volume production in the fourth quarter of 2025 as planned.",
+      "sources": [
+        "https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm"
+      ],
+      "digest": "7bcffc1839939321",
+      "claim": "Late in 2025, some TSMC 2-nanometer chips will appear, possibly for Apple."
+    },
+    "42495011-1": {
+      "verdict": "wrong",
+      "explanation": "Rockstar postponed Grand Theft Auto VI to November 2026.",
+      "sources": [
+        "https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026"
+      ],
+      "digest": "cdf3c7aed2ae5598",
+      "claim": "GTA 6 will be released."
+    },
+    "42505968-1": {
+      "verdict": "wrong",
+      "explanation": "Bitcoin's 2025 intraday range stayed above $50,000 throughout the year, with a low of $74,437.",
+      "sources": [
+        "https://www.coinglass.com/currencies/BTC/historical-data/2025"
+      ],
+      "digest": "3f7283aa92eb19e2",
+      "claim": "Bitcoin will drop to 50k."
+    },
+    "42505968-3": {
+      "verdict": "wrong",
+      "explanation": "CDU/CSU won the February 2025 Bundestag election with 208 seats, while AfD placed second with 152 seats.",
+      "sources": [
+        "https://www.bundeswahlleiterin.de/en/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html"
+      ],
+      "digest": "3f7283aa92eb19e2",
+      "claim": "AfD will win the German federal elections."
+    },
+    "42506195-4": {
+      "verdict": "correct",
+      "explanation": "Bitcoin ended 2025 at about $87,500, down more than 6% from its 2024 close despite reaching a record high earlier in the year.",
+      "sources": [
+        "https://www.coinglass.com/currencies/BTC/historical-data/2025"
+      ],
+      "digest": "61a36a7eaed6b658",
+      "claim": "Bitcoin will fall."
+    },
+    "42514890-5": {
+      "verdict": "correct",
+      "explanation": "Copernicus and NOAA both ranked 2025 as the third-warmest year on record, placing it within the ten hottest years ever recorded.",
+      "sources": [
+        "https://climate.copernicus.eu/copernicus-2025-was-third-hottest-year-record",
+        "https://www.ncei.noaa.gov/news/global-climate-202513"
+      ],
+      "digest": "6c1cc778039b1b79",
+      "claim": "2025 will rank among the ten hottest years ever recorded."
+    },
+    "42518477-4": {
+      "verdict": "correct",
+      "explanation": "Global solar capacity additions reached a record 647 GW during 2025.",
+      "sources": [
+        "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/"
+      ],
+      "digest": "71b5156126df1808",
+      "claim": "More solar capacity will be installed than in any year in history."
+    },
+    "42532393-4": {
+      "verdict": "correct",
+      "explanation": "Meta unveiled the Ray-Ban Display on September 17, 2025, its first consumer smart glasses with an in-lens display, and began US sales on September 30.",
+      "sources": [
+        "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/"
+      ],
+      "digest": "a452d2a26ca3e142",
+      "claim": "Ray-Ban Meta gains an AR display."
+    },
+    "46318553-2": {
+      "verdict": "correct",
+      "explanation": "NASA records Artemis II's launch on April 1, 2026 and its four astronauts' successful lunar flyby and splashdown off San Diego on April 10.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+      ],
+      "digest": "aa72f6a2156ccb70",
+      "claim": "Artemis II succeeds."
+    },
+    "46319442-52": {
+      "verdict": "correct",
+      "explanation": "Grand Theft Auto VI was available worldwide on PlayStation 5 and Xbox Series X|S from November 19, 2026.",
+      "sources": [
+        "https://www.rockstargames.com/VI/out-now"
+      ],
+      "digest": "f55646679f01700a",
+      "claim": "GTA 6 will be out."
+    },
+    "46320039-6": {
+      "verdict": "wrong",
+      "explanation": "SpaceX’s IPO closed on June 15, 2026, contradicting the forecast that neither SpaceX nor OpenAI would have an IPO moment.",
+      "sources": [
+        "https://ir.spacex.com/files/doc_financials/2026/q2/SpaceX-Reports-Second-Quarter-2026-Results.pdf"
+      ],
+      "digest": "d936075208696f34",
+      "claim": "Neither SpaceX nor OpenAI will have an IPO moment."
+    },
+    "46327248-12": {
+      "verdict": "wrong",
+      "explanation": "Democrats won a House majority in the 2026 midterms.",
+      "sources": [
+        "https://www.bbc.com/news/election/2026/us/results"
+      ],
+      "digest": "6771080e3ec8acf3",
+      "claim": "The GOP will retain control over the House in the upcoming Midterms."
+    },
+    "46362862-5": {
+      "verdict": "correct",
+      "explanation": "Bitcoin crossed below $50,000 on December 4, 2026.",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
+      ],
+      "digest": "5c8359bbfac3ed44",
+      "claim": "Bitcoin drops under $50,000."
+    },
+    "46362862-8": {
+      "verdict": "wrong",
+      "explanation": "Rockstar announced a November 19, 2026 launch before this comment was posted. It released the game on that date.",
+      "sources": [
+        "https://www.rockstargames.com/VI/out-now",
+        "https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026"
+      ],
+      "digest": "5c8359bbfac3ed44",
+      "claim": "GTA 6 is delayed again."
+    }
+  }
+}

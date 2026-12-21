@@ -1,0 +1,243 @@
+@import '@fontsource/ibm-plex-mono/latin-500.css';
+@font-face {
+	font-family: Inter;
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+	src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
+}
+:root {
+	color-scheme: light;
+	--paper: #fafaf8;
+	--panel: #fff;
+	--soft: #f6f6f3;
+	--line: #e4e4df;
+	--stroke: #d9dad4;
+	--ink: #1e201f;
+	--secondary: #454944;
+	--muted: #696d68;
+	--light: #90948e;
+	--orange: #f76320;
+	--accent: #c54509;
+	--tint: #fff1e7;
+	--green: #107356;
+	--green-bg: #e4f6ed;
+	--red: #bb3939;
+	--red-bg: #fceceb;
+	--blue: #375db6;
+	--blue-bg: #eaf0ff;
+	--gold: #8f5a0b;
+	--gold-bg: #fff3d9;
+	--mono: 'IBM Plex Mono', ui-monospace, monospace;
+	font-family: Inter, system-ui, sans-serif;
+	color: var(--ink);
+	background: var(--paper);
+	font-size: 15px;
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+}
+:root[data-theme='dark'] {
+	color-scheme: dark;
+	--paper: #161719;
+	--panel: #1d1f22;
+	--soft: #25272a;
+	--line: #303338;
+	--stroke: #41454b;
+	--ink: #f6f6f4;
+	--secondary: #d5d6d3;
+	--muted: #afb2b6;
+	--light: #969a9f;
+	--accent: #ff9154;
+	--tint: #3f2b21;
+	--green: #6fdfb7;
+	--green-bg: #163c33;
+	--red: #ff9696;
+	--red-bg: #432729;
+	--blue: #9ebeff;
+	--blue-bg: #233552;
+	--gold: #ffd080;
+	--gold-bg: #3d311d;
+}
+* {
+	box-sizing: border-box;
+}
+body,
+p,
+h1,
+h2,
+h3,
+blockquote {
+	margin: 0;
+}
+a {
+	color: inherit;
+	text-decoration: none;
+}
+button,
+input,
+select {
+	font: inherit;
+	color: inherit;
+}
+button {
+	border: 0;
+	background: none;
+	padding: 0;
+	cursor: pointer;
+}
+select {
+	cursor: pointer;
+}
+button:disabled {
+	cursor: default;
+	opacity: 0.45;
+}
+svg {
+	flex-shrink: 0;
+}
+::selection {
+	background: #ffccaa;
+	color: #151515;
+}
+:focus-visible {
+	outline: 2px solid var(--orange);
+	outline-offset: 3px;
+}
+.wrap {
+	width: min(1160px, calc(100% - 104px));
+	margin-inline: auto;
+}
+h1 {
+	font-size: clamp(32px, 3.2vw, 43px);
+	line-height: 1.13;
+	letter-spacing: -0.05em;
+	font-weight: 710;
+}
+h2 {
+	font-size: 24px;
+	line-height: 1.3;
+	letter-spacing: -0.045em;
+	font-weight: 665;
+}
+h3 {
+	font-size: 17px;
+	line-height: 1.4;
+	letter-spacing: -0.025em;
+	font-weight: 640;
+}
+.lead {
+	color: var(--muted);
+	margin-top: 11px;
+	font-size: 15px;
+	letter-spacing: -0.15px;
+	line-height: 1.55;
+}
+.icon,
+.btn,
+.field,
+.tag {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+}
+.icon {
+	height: 32px;
+	width: 32px;
+	color: var(--secondary);
+	border-radius: 6px;
+}
+.icon:hover,
+.btn:hover:not(:disabled),
+.field:hover {
+	background: var(--soft);
+	color: var(--ink);
+}
+.btn,
+.field {
+	background: var(--panel);
+	border-radius: 8px;
+	border: 1px solid var(--stroke);
+	color: var(--secondary);
+	position: relative;
+	height: 40px;
+	font-size: 13.5px;
+	font-weight: 510;
+	padding: 0 13px;
+	letter-spacing: -0.15px;
+	white-space: nowrap;
+	box-shadow: 0 1px 2px #181a1805;
+}
+.field select {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	width: 100%;
+}
+.field:focus-within {
+	outline: 2px solid var(--orange);
+	outline-offset: 2px;
+}
+.field.active,
+.btn.active {
+	color: var(--accent);
+	background: var(--tint);
+	border-color: color-mix(in srgb, var(--orange) 45%, var(--line));
+}
+.panel {
+	background: var(--panel);
+	border-radius: 12px;
+	border: 1px solid var(--line);
+	box-shadow: 0 1px 3px #25241d05;
+}
+.mono {
+	font-family: var(--mono);
+	font-weight: 500;
+	font-variant-numeric: tabular-nums;
+}
+.eyebrow {
+	font-family: var(--mono);
+	font-weight: 500;
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--muted);
+}
+.link {
+	color: var(--accent);
+	font-weight: 525;
+	cursor: pointer;
+}
+.link:hover {
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+.sr {
+	position: absolute;
+	clip-path: inset(50%);
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	white-space: nowrap;
+}
+@media (max-width: 960px) {
+	.wrap {
+		width: calc(100% - 52px);
+	}
+}
+@media (max-width: 630px) {
+	.wrap {
+		width: calc(100% - 32px);
+	}
+	.lead {
+		font-size: 14px;
+	}
+	h1 {
+		font-size: 30px;
+	}
+	.btn,
+	.field {
+		font-size: 13px;
+		padding: 0 10px;
+	}
+}

@@ -1,12 +1,14 @@
-import type { PlaywrightTestConfig } from '@playwright/test';
+import { defineConfig } from '@playwright/test';
 
-const config: PlaywrightTestConfig = {
+const port = Number(Bun.env.HN_TEST_PORT ?? 8793);
+const baseURL = `http://127.0.0.1:${port}`;
+export default defineConfig({
 	webServer: {
-		command: 'npm run build && npm run preview',
-		port: 4173
+		command: `bun run build && bunx --bun vite preview --host 127.0.0.1 --port ${port} --strictPort`,
+		url: baseURL,
+		timeout: 90000
 	},
+	use: { baseURL, trace: 'retain-on-failure' },
 	testDir: 'tests',
-	testMatch: /(.+\.)?(test|spec)\.[jt]s/
-};
-
-export default config;
+	workers: 2
+});

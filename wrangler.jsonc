@@ -1,0 +1,18 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "hn-predictions",
+	"compatibility_date": "2026-12-21",
+	"workers_dev": false,
+	"routes": [
+		{
+			"pattern": "hn-predictions.eamag.me",
+			"zone_name": "eamag.me",
+			"custom_domain": true
+		}
+	],
+	"assets": {
+		"directory": "./build",
+		"html_handling": "auto-trailing-slash",
+		"not_found_handling": "404-page"
+	}
+}
